@@ -1,0 +1,24 @@
+﻿Analyzing login_with_rive_animation_ia...                       
+
+   info - Parameter 'key' could be a super parameter - lib\rive_bear_login.dart:6:9 - use_super_parameters
+  error - Undefined class 'StateMachineController' - lib\rive_bear_login.dart:23:3 - undefined_class
+  error - The type 'SMIInput' is declared with 0 type parameters, but 1 type arguments were given - lib\rive_bear_login.dart:26:3 - wrong_number_of_type_arguments
+  error - The type 'SMIInput' is declared with 0 type parameters, but 1 type arguments were given - lib\rive_bear_login.dart:27:3 - wrong_number_of_type_arguments
+  error - The type 'SMIInput' is declared with 0 type parameters, but 1 type arguments were given - lib\rive_bear_login.dart:28:3 - wrong_number_of_type_arguments
+  error - Undefined class 'SMITrigger' - lib\rive_bear_login.dart:29:3 - undefined_class
+  error - Undefined class 'SMITrigger' - lib\rive_bear_login.dart:30:3 - undefined_class
+  error - Undefined name 'RiveFile' - lib\rive_bear_login.dart:38:20 - undefined_identifier
+  error - Undefined name 'StateMachineController' - lib\rive_bear_login.dart:42:33 - undefined_identifier
+  error - The name 'SMITrigger' isn't a type, so it can't be used in an 'as' expression - lib\rive_bear_login.dart:55:68 - cast_to_non_type
+  error - The name 'SMITrigger' isn't a type, so it can't be used in an 'as' expression - lib\rive_bear_login.dart:56:69 - cast_to_non_type
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:74:20 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:75:19 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:77:20 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:83:20 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:84:19 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:86:19 - undefined_setter
+  error - The setter 'value' isn't defined for the type 'SMIInput' - lib\rive_bear_login.dart:93:17 - undefined_setter
+  error - The argument type 'Object' can't be assigned to the parameter type 'Widget?'.  - lib\rive_bear_login.dart:147:24 - argument_type_not_assignable
+  error - The named parameter 'artboard' isn't defined - lib\rive_bear_login.dart:149:28 - undefined_named_parameter
+  error - The named parameter 'fit' isn't defined - lib\rive_bear_login.dart:149:54 - undefined_named_parameter
+
